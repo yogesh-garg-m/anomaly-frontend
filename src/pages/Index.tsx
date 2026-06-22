@@ -1,6 +1,6 @@
 import { useState, useCallback, type Dispatch, type SetStateAction } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Activity, AlertTriangle, CheckCircle2, Clock, RotateCcw, Scan, Shield } from "lucide-react";
+import { Activity, AlertTriangle, CheckCircle2, Clock, Cpu, RotateCcw, Scan, Shield } from "lucide-react";
 import {
   Area,
   CartesianGrid,
@@ -390,9 +390,13 @@ You MUST respond with valid JSON in this exact format (no markdown, no extra tex
             <h2 className="text-4xl font-bold tracking-tight text-gradient mb-3">
               Video Threat Detection
             </h2>
-            <p className="text-sm text-muted-foreground max-w-lg mx-auto leading-relaxed">
+            <p className="text-sm text-muted-foreground max-w-lg mx-auto leading-relaxed mb-4">
               Upload a video and the anomaly model narrows it to suspicious moments before multimodal AI explains what happened.
             </p>
+            <div className="inline-flex items-center gap-2 rounded-lg border border-yellow-500/10 bg-yellow-500/5 px-3 py-1.5 text-[11px] font-mono text-yellow-500/80 max-w-md mx-auto">
+              <Cpu className="h-3.5 w-3.5 text-yellow-500/60 shrink-0" />
+              <span>Pipeline running on CPU: ~2.5s per second of video (vs ~0.05s on GPU)</span>
+            </div>
           </motion.div>
 
           {/* Upload */}
